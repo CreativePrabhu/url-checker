@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+input { width: 300px; padding: 5px; margin-bottom: 10px; }
+.result { margin-top: 10px; font-weight: bold; }
+.file { color: green; }
+.folder { color: blue; }
+.error { color: red; }
